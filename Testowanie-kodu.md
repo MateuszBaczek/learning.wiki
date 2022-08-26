@@ -1,6 +1,6 @@
 Z wykorzystaniem Visual Studio Code
 
-1. Upewnij się że zainstalowałeś kompilator języka
+1. Upewnij się że zainstalowałeś kompilator języka - instalator: https://sourceforge.net/projects/mingw/
 2. Otwórz terminal w programie Visual Studio Code - wybierz PowerShell
 3. Komendy
 
