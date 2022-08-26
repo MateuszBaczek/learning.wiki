@@ -26,7 +26,7 @@ Zawsze sprawdź na jakim branchu pracujesz!
 
 Jak sprawdzić:
 
-Po otwarciu terminala bash w Visual Studio Code
+Po otwarciu terminala bash w Visual Studio Code (Ctrl + Shift + `)
 
 
 
