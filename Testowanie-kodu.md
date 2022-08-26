@@ -19,4 +19,5 @@ Sprawdzenie działania pliku .exe
 ```PowerShell
 PS .\main.exe
 ```
+Aby sprawdzić program po modyfikacji należy wykonać obie komendy ponownie!
 
