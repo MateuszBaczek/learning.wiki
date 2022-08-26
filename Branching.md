@@ -26,7 +26,12 @@ Zawsze sprawdź na jakim branchu pracujesz!
 
 Jak sprawdzić:
 
-Po otwarciu terminala bash w Visual Studio Code (Ctrl + Shift + `)
+Po otwarciu terminala bash w Visual Studio Code (Ctrl + Shift + `), sprawdź zaznaczony obszar.
+Wypisana jest tam nazwa brancha który jest obecnie w użyciu.
+
+![image](https://user-images.githubusercontent.com/66321492/186924722-599e30e2-5687-4d11-8fa2-d65cf2ee8ba3.png)
+
+
 
 
 
