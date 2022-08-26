@@ -8,4 +8,5 @@ Przykład:
 3. Wprowadzam funkcjonalność zabezpieczającą hasła
 4. Scalam kod z masterem, sprawdzając czy nigdzie nie wystąpiły konflikty.
 
-![image](https://user-images.githubusercontent.com/66321492/186916439-ea183639-ddbd-4b21-ab7a-1b6b3924b398.png)
+![image](https://user-images.githubusercontent.com/66321492/186920331-9ae9fd01-beaf-4ec1-9a4d-922c3af49446.png)
+
