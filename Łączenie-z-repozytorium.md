@@ -1,4 +1,4 @@
-## Łączenie z repozytorium i pierwszy push
+Łączenie z repozytorium i pierwszy push
 
 1. Utworzenie nowego folderu
 2. Otwarcie Git Bash w utworzonym folderze
