@@ -1,4 +1,5 @@
 Menu
 1. [[Łączenie z repozytorium|Łączenie z repozytorium]]
-2. [[Branching|Branching]]
-3. [[Testowanie kodu|Testowanie kodu]]
+2. [[Praca z Bash i PowerShell|Praca z Bash i PowerShell]]
+3. [[Branching|Branching]]
+4. [[Testowanie kodu|Testowanie kodu]]
