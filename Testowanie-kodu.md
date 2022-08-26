@@ -1,4 +1,4 @@
-## Z wykorzystaniem Visual Studio Code
+Z wykorzystaniem Visual Studio Code
 
 1. Upewnij się że zainstalowałeś kompilator języka
 2. Otwórz terminal w programie Visual Studio Code - wybierz PowerShell
