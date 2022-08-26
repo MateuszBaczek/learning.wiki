@@ -13,3 +13,10 @@ PS g++ main.cpp -o main
 g++ - nazwa kompilatora
 main.cpp - nazwa pliku roboczego
 -o main - określenie nazwy pliku .exe
+
+Sprawdzenie działania pliku .exe
+
+```PowerShell
+PS .\main.exe
+```
+
