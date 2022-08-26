@@ -9,7 +9,6 @@ Aby sprawdzić działanie programu w języku C++ należy utworzyć plik .exe na 
 ```PowerShell
 PS g++ main.cpp -o main
 ```
-
 g++ - nazwa kompilatora\
 main.cpp - nazwa pliku roboczego\
 -o main - określenie nazwy pliku .exe
