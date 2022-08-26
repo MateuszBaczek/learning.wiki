@@ -6,6 +6,6 @@ Z wykorzystaniem Visual Studio Code
 
 Aby sprawdzić działanie programu w języku C++ należy utworzyć plik .exe na podstawie pliku w którym tworzony jest program
 
-``` PowerSheel
+```
 PS g++ main.cpp -o main
 ```
