@@ -1,2 +1,2 @@
 ## Menu
-1. [Link Text](WikiPage)
+1. [Łączenie z repozytorium](Łączenie z repozytorium)
