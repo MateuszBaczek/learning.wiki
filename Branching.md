@@ -1,6 +1,8 @@
 Git posiada bardzo dobrze zaprojektowaną funkcjonalność, zwaną branchingiem (rozgałęzieniami, działaniem w strukturze drzewa). Pozwala ona na tworzeniu rozgałęzień (branchy), które pozwalają nam pracować nad nowymi funkcjonalnościami, naprawą błędów itp, bez ryzyka dla kodu głównego.
  
-Nie pracujemy na branchu master! Jest to branch główny, który ma przetrzymywać sprawdzony, bezpieczny i działający kod programu. Każdy branch, po zakończeniu na nim pracy, można sprawdzić i scalić z masterem. proces sprawdzania i scalania pozwala znaleźć ewentualne błędy i zablokować uszkodzenie brancha master. Jeśli cały czas pracowalibyśmy na branchu master, ryzyko nieodwracalnego uszkodzenia wcześniej działającego kodu, byłoby dużo wyższe
+Nie pracujemy na branchu master! 
+
+Jest to branch główny, który ma przetrzymywać sprawdzony, bezpieczny i działający kod programu. Każdy branch, po zakończeniu na nim pracy, można sprawdzić i scalić z masterem. proces sprawdzania i scalania pozwala znaleźć ewentualne błędy i zablokować uszkodzenie brancha master. Jeśli cały czas pracowalibyśmy na branchu master, ryzyko nieodwracalnego uszkodzenia wcześniej działającego kodu, byłoby dużo wyższe
 
 Przykład:
 1. Pracuję nad programem który ma dodawać użytkowników do bazy danych i chcę aby hasła użytkowników zostały zabezpieczone metodą hash.
@@ -9,4 +11,13 @@ Przykład:
 4. Scalam kod z masterem, sprawdzając czy nigdzie nie wystąpiły konflikty.
 
 ![image](https://user-images.githubusercontent.com/66321492/186920331-9ae9fd01-beaf-4ec1-9a4d-922c3af49446.png)
+
+Dodawanie nowego brancha
+
+```bash
+$ git checkout -b branchname
+$ git push origin branchname
+
+```
+
 
