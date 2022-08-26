@@ -1,1 +1,0 @@
-Jak się połączyć
