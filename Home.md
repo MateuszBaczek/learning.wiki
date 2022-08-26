@@ -1,4 +1,4 @@
 ## Menu
 
-1. [Jak połączyć się z repozytorium]
+1. [Jak połączyć się z repozytorium](Jak połączyć się z repozytorium)
 
