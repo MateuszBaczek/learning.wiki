@@ -1,2 +1,2 @@
 ## Menu
-1. [Laczenie z repozytorium](Laczenie z repozytorium)
+1. [[Łączenie z repozytorium|Łączenie z repozytorium]]
