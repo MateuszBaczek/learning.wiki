@@ -5,7 +5,7 @@
 
 3. Wykonanie komend
 
-``` bash
+```bash
 $ git remote add origin git@github.com:MateuszBaczek/learning.git
 $ git add .
 $ git commit -m "nazwa commita"
