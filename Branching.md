@@ -14,10 +14,19 @@ Przykład:
 
 Dodawanie nowego brancha
 
+1. Komenda tworząca nowego brancha z mastera
+2. Piewszy push na nowy branch
+
 ```bash
 $ git checkout -b branchname
 $ git push origin branchname
 
 ```
+Zawsze sprawdź na jakim branchu pracujesz!
+
+Jak sprawdzić:
+
+Po otwarciu terminala bash w Visual Studio Code
+
 
 
